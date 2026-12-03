@@ -245,5 +245,7 @@
                 xmlUrl="https://publicaciones.uap.edu.ar/index.php/davarlogos/gateway/plugin/WebFeedGatewayPlugin/rss2" htmlUrl="https://publicaciones.uap.edu.ar/index.php/davarlogos/"/>
         <outline text="[1171-2] Nordic Journal of Practical Theology" title="[1171-2] Nordic Journal of Practical Theology" type="rss" 
                 xmlUrl="https://journals.mf.no/tpt/en/gateway/plugin/WebFeedGatewayPlugin/rss2" htmlUrl="https://journals.mf.no/tpt/en/"/>
+        <outline text="[1485-2-RW] Religio" title="[1485-2-RW] Religio" type="rss" 
+                xmlUrl="https://journals.phil.muni.cz/religio/gateway/plugin/WebFeedGatewayPlugin/rss2" htmlUrl="https://journals.phil.muni.cz/religio/"/>
     </body>
     </opml>
