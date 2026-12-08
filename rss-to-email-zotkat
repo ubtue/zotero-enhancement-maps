@@ -247,5 +247,7 @@
                 xmlUrl="https://journals.mf.no/tpt/en/gateway/plugin/WebFeedGatewayPlugin/rss2" htmlUrl="https://journals.mf.no/tpt/en/"/>
         <outline text="[1485-2-RW] Religio" title="[1485-2-RW] Religio" type="rss" 
                 xmlUrl="https://journals.phil.muni.cz/religio/gateway/plugin/WebFeedGatewayPlugin/rss2" htmlUrl="https://journals.phil.muni.cz/religio/"/>
+        <outline text="[1908-1] Aethiopica" title="[1908-1] Aethiopica" type="rss" 
+                xmlUrl="https://journals.sub.uni-hamburg.de/aethiopica/gateway/plugin/WebFeedGatewayPlugin/rss2" htmlUrl="https://journals.sub.uni-hamburg.de/aethiopica/"/>
     </body>
     </opml>
