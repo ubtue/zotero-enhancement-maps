@@ -253,5 +253,7 @@
                 xmlUrl="https://www.cambridge.org/core/rss/product/id/9C95290E9D4E6952CFBE34517CADDCA3" htmlUrl="https://www.cambridge.org/core/rss/product/id/9C95290E9D4E6952CFBE34517CADDCA3"/>
         <outline text="[1880-3] Ecclesiastical Law Journal" title="[1880-3] Ecclesiastical Law Journal" type="rss" 
                 xmlUrl="https://www.cambridge.org/core/rss/product/id/C1329296268BBF2E22DEEA0010CCE2CB" htmlUrl="https://www.cambridge.org/core/rss/product/id/C1329296268BBF2E22DEEA0010CCE2CB"/>
+        <outline text="[1514-4] Cambridge Quarterly of Healthcare Ethics" title="[1514-4] Cambridge Quarterly of Healthcare Ethics" type="rss" 
+                xmlUrl="https://www.cambridge.org/core/rss/product/id/608A8A88AE6452F40178C159EB0B2F12" htmlUrl="https://www.cambridge.org/core/rss/product/id/608A8A88AE6452F40178C159EB0B2F12"/>
     </body>
     </opml>
