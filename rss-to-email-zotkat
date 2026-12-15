@@ -247,5 +247,7 @@
                 xmlUrl="https://journals.phil.muni.cz/religio/gateway/plugin/WebFeedGatewayPlugin/rss2" htmlUrl="https://journals.phil.muni.cz/religio/"/>
         <outline text="[1908-1] Aethiopica" title="[1908-1] Aethiopica" type="rss" 
                 xmlUrl="https://journals.sub.uni-hamburg.de/aethiopica/gateway/plugin/WebFeedGatewayPlugin/rss2" htmlUrl="https://journals.sub.uni-hamburg.de/aethiopica/"/>
+        <outline text="[764-6] New blackfriars" title="[764-6] New blackfriars" type="rss" 
+                xmlUrl="https://www.cambridge.org/core/rss/product/id/3C5024A65C96E0BD1F49853A32A7AB0F" htmlUrl="https://www.cambridge.org/core/rss/product/id/3C5024A65C96E0BD1F49853A32A7AB0F"/>
     </body>
     </opml>
