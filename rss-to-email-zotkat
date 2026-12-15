@@ -132,8 +132,6 @@
                 xmlUrl="https://journal.equinoxpub.com/FIR/gateway/plugin/WebFeedGatewayPlugin/rss" htmlUrl="https://journal.equinoxpub.com/FIR"/>
         <outline text="[2002-2-RW] Ilorin Journal of Religious Studies" title="[2002-2] Ilorin Journal of Religious Studies" type="rss" 
                 xmlUrl="https://www.ajol.info/index.php/ijrs/gateway/plugin/WebFeedGatewayPlugin/rss2" htmlUrl="https://www.ajol.info/index.php/ijrs"/>
-        <outline text="[2003-4-RW] Implicit Religion" title="Implicit Religion" type="rss" 
-                xmlUrl="https://journal.equinoxpub.com/IR/gateway/plugin/WebFeedGatewayPlugin/rss" htmlUrl="https://journal.equinoxpub.com/IR"/>
         <outline text="[2049-2-RW] Journal of Global Buddhism" title="[2049] Journal of Global Buddhism" type="rss" 
                 xmlUrl="https://www.globalbuddhism.org/gateway/plugin/WebFeedGatewayPlugin/rss2" htmlUrl="https://www.globalbuddhism.org/"/>
         <outline text="[2060-3-RW] Journal of Law and Religion" title="[2060] Journal of Law and Religion" type="rss" 
