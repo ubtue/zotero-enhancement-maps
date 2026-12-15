@@ -251,5 +251,7 @@
                 xmlUrl="https://www.cambridge.org/core/rss/product/id/3C5024A65C96E0BD1F49853A32A7AB0F" htmlUrl="https://www.cambridge.org/core/rss/product/id/3C5024A65C96E0BD1F49853A32A7AB0F"/>
         <outline text="[1477-3-RW] Religion and American Culture" title="[1477-3-RW] Religion and American Culture" type="rss" 
                 xmlUrl="https://www.cambridge.org/core/rss/product/id/9C95290E9D4E6952CFBE34517CADDCA3" htmlUrl="https://www.cambridge.org/core/rss/product/id/9C95290E9D4E6952CFBE34517CADDCA3"/>
+        <outline text="[1880-3] Ecclesiastical Law Journal" title="[1880-3] Ecclesiastical Law Journal" type="rss" 
+                xmlUrl="https://www.cambridge.org/core/rss/product/id/C1329296268BBF2E22DEEA0010CCE2CB" htmlUrl="https://www.cambridge.org/core/rss/product/id/C1329296268BBF2E22DEEA0010CCE2CB"/>
     </body>
     </opml>
