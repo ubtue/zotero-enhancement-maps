@@ -255,5 +255,7 @@
                 xmlUrl="https://www.cambridge.org/core/rss/product/id/C1329296268BBF2E22DEEA0010CCE2CB" htmlUrl="https://www.cambridge.org/core/rss/product/id/C1329296268BBF2E22DEEA0010CCE2CB"/>
         <outline text="[1514-4] Cambridge Quarterly of Healthcare Ethics" title="[1514-4] Cambridge Quarterly of Healthcare Ethics" type="rss" 
                 xmlUrl="https://www.cambridge.org/core/rss/product/id/608A8A88AE6452F40178C159EB0B2F12" htmlUrl="https://www.cambridge.org/core/rss/product/id/608A8A88AE6452F40178C159EB0B2F12"/>
+        <outline text="[1347-4] The Journal of Ecclesiastical History" title="[1347-4] The Journal of Ecclesiastical History" type="rss" 
+                xmlUrl="https://www.cambridge.org/core/rss/product/id/8EF6696C5F923E985C82359461BA4F16" htmlUrl="https://www.cambridge.org/core/rss/product/id/8EF6696C5F923E985C82359461BA4F16"/>
     </body>
     </opml>
